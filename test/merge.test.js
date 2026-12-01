@@ -85,7 +85,7 @@ assert.deepEqual(anna.phones, ["+79160000001", "+79165550000"]);
 assert.deepEqual(aggregate({ crm, erp }), aggregate({ crm, erp }));
 
 // Snapshot must match the freshly computed payload.
-const snapshot = JSON.parse(await readFile(join(__dirname, "..", "public", "result.json"), "utf8"));
+const snapshot = JSON.parse(await readFile(join(__dirname, "..", "result.json"), "utf8"));
 assert.deepEqual(snapshot, { clients: result.clients, stats: result.stats });
 
 console.log("all tests passed");

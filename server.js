@@ -6,7 +6,7 @@ import { buildResult } from "./lib/aggregate.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 3000;
-const SNAPSHOT = join(__dirname, "public", "result.json");
+const SNAPSHOT = join(__dirname, "result.json");
 
 async function payload() {
   try {

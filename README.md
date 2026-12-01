@@ -4,7 +4,9 @@ Transitively merges CRM leads (`/api/v3/crm`) and 1C clients (`/api/v3/erp`),
 normalises contacts, drops spam / contactless records and keeps shared
 ("service") contacts out of the merge.
 
-**Live JSON:** https://t9hf7l.csb.app/result.json
+**Live JSON:** https://aslamovdanila.github.io/ooobs-crm-erp-merge/result.json
+
+Alias endpoint: https://t9hf7l.csb.app/result (same payload, `application/octet-stream`).
 
 ## Result
 
@@ -66,8 +68,9 @@ lib/aggregate.js      normalisation, service-contact detection, merge
 server.js             plain Node server -> GET /result
 api/result.js         Vercel serverless handler
 vercel.json           rewrites /result -> /api/result
-scripts/build.js      regenerates public/result.json
-public/result.json    idempotent snapshot used as fallback / static hosting
+scripts/build.js      regenerates result.json
+result.json           idempotent snapshot used as fallback / static hosting
+index.html            static landing page (GitHub Pages)
 test/merge.test.js    assertions for stats, traps, amounts, idempotency
 ```
 
@@ -75,7 +78,7 @@ test/merge.test.js    assertions for stats, traps, amounts, idempotency
 
 ```bash
 npm start            # http://localhost:3000/result
-npm run build        # refresh public/result.json
+npm run build        # refresh result.json
 npm test             # unit + integration assertions
 ```
 
