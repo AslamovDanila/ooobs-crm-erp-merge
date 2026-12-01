@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRM + 1C merge result</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 48px auto; max-width: 720px; padding: 0 20px; line-height: 1.55; }
+    h1 { margin-bottom: 8px; }
+    code { background: rgba(127,127,127,.15); padding: 2px 6px; border-radius: 4px; }
+    table { border-collapse: collapse; margin: 20px 0; }
+    td { padding: 6px 18px 6px 0; border-bottom: 1px solid rgba(127,127,127,.25); }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>CRM + 1C merged clients</h1>
+  <p>JSON endpoint: <a href="result.json"><code>result.json</code></a></p>
+  <table>
+    <tr><td><code>crm_fetched</code></td><td>17</td></tr>
+    <tr><td><code>erp_fetched</code></td><td>11</td></tr>
+    <tr><td><code>records_dropped</code></td><td>5</td></tr>
+    <tr><td><code>duplicates_merged</code></td><td>7</td></tr>
+    <tr><td><code>unique_clients</code></td><td>16</td></tr>
+  </table>
+  <p>Service contacts excluded from merging: <code>+74951234567</code>, <code>info@bestcompany.ru</code>.</p>
+</body>
+</html>
